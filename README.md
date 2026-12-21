@@ -1,7 +1,7 @@
 # Ruined Castle: a fan-made map for Nosgoth
 
 > **Alpha version.** This is an early test version. It loads and plays against bots, but some things don't work yet.
-> Read [Limits](#limits) before you play.
+> Read [Known issues and limits](#known-issues-and-limits) before you play.
 
 ![The castle on its cliff at dusk](images/castle-on-the-cliff.jpg)
 
@@ -60,10 +60,19 @@ Turn the castle off before you update Nosgoth or the community mod, and turn it 
 If you copied the files by hand, delete those two files instead.
 
 
-## Limits
+## Known issues and limits
 
-This is an alpha version. Known limits:
+This is an alpha version. Known issues and limits:
 
+- **A Tyrant can't climb out of the catacombs.** He is too tall for the four stairs that lead up out of them, so a
+  Tyrant who starts down there, or walks down, gets stuck. The stairs inside the tower probably stop him too. All
+  humans and the other vampires fit. A fix is ready and comes with the next version
+  ([issue #1](https://github.com/serferdinand2/ruined_castle_nosgoth_map/issues/1)). Until then, if your Tyrant is
+  stuck, use `switchteam` (the plain `suicide` command does nothing in Nosgoth):
+  1. Press `~`, type `switchteam` and press Enter. Your Tyrant dies and you move to the human team.
+  2. While the class picker is still on screen, type `switchteam` again and press Enter. You're back with the
+     vampires.
+  3. Pick your class. If you start in the catacombs again, pick another vampire, or do steps 1 and 2 once more.
 - **The healing and ammo stations don't work yet.** They stand in the map, but holding E at them does nothing. This
   is a known bug.
 - **The castle isn't in the game's map menu.** The Play and Private Match screens can't list it. Start it from
