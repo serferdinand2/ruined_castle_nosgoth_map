@@ -112,8 +112,9 @@ engine build as the game (10246) and writes 860. Later releases write higher num
 
 ## 3. Set up the kit
 
-1. Put the kit into a folder with **no spaces** in its path, such as `C:\nosgoth-kit`. The editor's commands break on
-   spaces.
+1. Get the kit. On the [castle's GitHub page](https://github.com/serferdinand2/ruined_castle_nosgoth_map), select
+   **Code** > **Download ZIP**, and unpack it. The kit is the folder `mapmaking`. Copy it to a place with **no spaces** in its
+   path, and call it `C:\nosgoth-kit`, for example. The editor's commands break on spaces.
 2. Install UDK. Its installer offers `C:\UDK\UDK-2012-07`.
 3. Open a **Command Prompt** (`cmd`), not PowerShell. PowerShell saves text in a form that the tools can't read.
 4. Go to the kit and tell it where the editor is:
@@ -962,7 +963,10 @@ If your map isn't a castle at all, these files are where most of your work goes.
 walls look like.
 
 
-## Credits
+## License and credits
+
+This guide and the tools in the kit are under the [MIT license](LICENSE). Use them, change them, and share what you make.
+The map you make is yours. Epic's license for UDK still applies to it: don't sell it.
 
 Made for the Nosgoth community from the work on Ruined Castle. Models and pictures come from Poly Haven (CC0).
 

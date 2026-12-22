@@ -14,6 +14,14 @@ underneath. Humans defend the castle. Team Deathmatch.
 - Fallen walls and broken floors, and seven walls that a charging Tyrant breaks open
 - Ten stations that refill health and ammo
 
+**In this repository**
+
+| | |
+|---|---|
+| [Releases](https://github.com/serferdinand2/ruined_castle_nosgoth_map/releases) | The map, ready to install |
+| This page | How to install and play it, and what doesn't work yet |
+| [How to make a map for Nosgoth](mapmaking/README.md) | A step-by-step guide, with the tools that built the castle |
+
 
 ## What you need
 
@@ -88,8 +96,14 @@ This is an alpha version. Known issues and limits:
 
 ## Make your own map
 
-[How to make a map for Nosgoth](mapmaking/README.md) explains, step by step, how this castle was made. The tools that
-built it are in the same folder, with two small example maps to start from.
+[How to make a map for Nosgoth](mapmaking/README.md) goes from an empty PC to a map that your friends can download. The
+tools that built the castle are in the same folder, with two small example maps to start from.
+
+![The guide's example house, in the game](mapmaking/docs/guide-images/first-map-in-the-game.jpg)
+
+The guide and the tools are free to use and change ([MIT license](mapmaking/LICENSE)). They are written for Windows, but so far
+they have only run on a Mac. If something doesn't work on your PC, please
+[open an issue](https://github.com/serferdinand2/ruined_castle_nosgoth_map/issues).
 
 
 ## Version
@@ -107,6 +121,7 @@ press Enter. It replaces the old map.
 - Four more walls a charging Tyrant breaks: from the graveyard into the tower, from the gallows yard into the
   scriptorium, from the north field into the torture chamber, and from the long gallery into the red chamber.
 - A Tyrant fits through the door between the refectory and the inner court.
+- A guide and the tools to [make your own map](mapmaking/README.md).
 
 
 ## Credits
@@ -114,6 +129,7 @@ press Enter. It replaces the old map.
 Stone, wood and furniture: scans from [Poly Haven](https://polyhaven.com), free for any use (CC0).
 The map copies nothing from the game or its original maps. The healing stations and some fire effects are the
 game's own, used by name only.
+The guide and the tools in `mapmaking` are under the MIT license.
 
 This is an independent fan project, free to share and not for sale. It isn't made by or affiliated with
 Square Enix or the Nosgoth community mod team.
