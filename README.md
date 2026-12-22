@@ -11,7 +11,8 @@ underneath. Humans defend the castle. Team Deathmatch.
 - A courtyard, a chapel, a great hall, a throne room, a library and a tower you can climb into
 - Catacombs under the castle, where the vampires also start
 - Three start points for each team
-- Fallen walls and broken floors, and three walls that a charging Tyrant breaks open
+- Fallen walls and broken floors, and seven walls that a charging Tyrant breaks open
+- Ten stations that refill health and ammo
 
 
 ## What you need
@@ -64,17 +65,6 @@ If you copied the files by hand, delete those two files instead.
 
 This is an alpha version. Known issues and limits:
 
-- **A Tyrant can't climb out of the catacombs.** He is too tall for the four stairs that lead up out of them, so a
-  Tyrant who starts down there, or walks down, gets stuck. The stairs inside the tower probably stop him too. All
-  humans and the other vampires fit. A fix is ready and comes with the next version
-  ([issue #1](https://github.com/serferdinand2/ruined_castle_nosgoth_map/issues/1)). Until then, if your Tyrant is
-  stuck, use `switchteam` (the plain `suicide` command does nothing in Nosgoth):
-  1. Press `~`, type `switchteam` and press Enter. Your Tyrant dies and you move to the human team.
-  2. While the class picker is still on screen, type `switchteam` again and press Enter. You're back with the
-     vampires.
-  3. Pick your class. If you start in the catacombs again, pick another vampire, or do steps 1 and 2 once more.
-- **The healing and ammo stations don't work yet.** They stand in the map, but holding E at them does nothing. This
-  is a known bug.
 - **The castle isn't in the game's map menu.** The Play and Private Match screens can't list it. Start it from
   the console, as shown above.
 - **Playing with friends hasn't been tested.** `castle.bat` has options to host (`4`) and join (`5`), but nobody has
@@ -83,7 +73,7 @@ This is an alpha version. Known issues and limits:
 - **`castle.bat` hasn't run on a real Windows PC yet**, only in a Windows emulator. If it fails, use the
   install by hand above.
 - **Bots** don't go through walls after a Tyrant breaks them. Once, a bot got stuck on a stair railing.
-- **Speed** was measured on one computer only: 32 to 44 frames a second with bots.
+- **Speed** was measured on one computer only: about 30 to 50 frames a second with bots.
 - The download is 50 MB. In the game's folder, the map takes 110 MB.
 
 
@@ -98,7 +88,19 @@ This is an alpha version. Known issues and limits:
 
 ## Version
 
-`6ee53a90`. `castle.bat` shows yours with option `6`.
+`4a460db4` (0.2 alpha). `castle.bat` shows yours with option `6`.
+
+To update from 0.1: close Nosgoth, unpack the new zip into a folder of its own, start its `castle.bat`, type `1` and
+press Enter. It replaces the old map.
+
+**New in 0.2**
+
+- A Tyrant gets out of the catacombs and up the tower. All staircases were too low for him there
+  ([issue #1](https://github.com/serferdinand2/ruined_castle_nosgoth_map/issues/1)).
+- The healing and ammo stations work: stand in front of one and hold E.
+- Four more walls a charging Tyrant breaks: from the graveyard into the tower, from the gallows yard into the
+  scriptorium, from the north field into the torture chamber, and from the long gallery into the red chamber.
+- A Tyrant fits through the door between the refectory and the inner court.
 
 
 ## Credits
