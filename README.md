@@ -23,7 +23,7 @@ underneath. Humans defend the castle. Team Deathmatch.
 
 ## Install
 
-1. Download `nosgoth-castle-6ee53a90.zip` from the [latest release](https://github.com/serferdinand2/ruined_castle_nosgoth_map/releases).
+1. Download `nosgoth-castle-4a460db4.zip` from the [latest release](https://github.com/serferdinand2/ruined_castle_nosgoth_map/releases).
 2. Unpack the whole zip into a folder of its own. Don't start anything from inside the zip.
 3. Close Nosgoth if it's open.
 4. Double-click `castle.bat`. If Windows warns you about it, choose **More info**, then **Run anyway**.
