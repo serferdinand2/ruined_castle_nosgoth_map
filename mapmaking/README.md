@@ -64,8 +64,8 @@ corner, and walls that a charging Tyrant breaks.
 
 **What nobody has managed yet:**
 
-- Adding a map to the game's Play or Private Match menus. The list is inside a file that is encrypted. Players type one
-  line instead.
+- Adding a map to the game's Play or Private Match menus. The list of maps isn't in any file that can be read, so it is
+  probably in the game's encrypted settings or in the community mod's own code. Players type one line instead.
 - Materials with effects of their own. The game only draws effects that came with it. Your own *pictures* work fine.
 
 
@@ -763,15 +763,29 @@ there itself.
 **Everyone in a match needs the same files.** The version is 8 characters worked out from all map files, and the installer
 shows it. Tell people to compare it when they can't join.
 
-To host, a player adds `?listen` to the line, and the others open the host's address:
+### Play it with friends
 
-```
-open mill_art_p?mode=tdm?bots=5?listen
-open 203.0.113.5:7777
-```
+> **Not tested yet.** Hosting was only tried alone, on one of the game's own maps: the game opened its port, and the host could
+> play. Its log also spoke of kicking a player who isn't part of the lobby. That didn't stop the host, but it might stop a
+> friend.
 
-The game uses port 7777 (UDP), and the host's router may have to let it through. Nobody has played the castle over the internet
-yet, so treat this part as untested.
+1. Everyone installs the same version of the map.
+2. The host opens the map from the main menu, with `?listen` at the end:
+
+   ```
+   open mill_art_p?mode=tdm?bots=5?listen
+   ```
+
+3. Everyone else types the host's address in their own main menu. This one is only an example:
+
+   ```
+   open 203.0.113.5:7777
+   ```
+
+- **On the same network,** use the local address of the host's computer. On Windows, `ipconfig` shows it as **IPv4 Address**.
+- **Over the internet,** use the host's public address. The host's router has to pass port 7777 (UDP) on to that computer.
+  Look for "port forwarding" in its settings.
+- Try it on the same network first. Then the router can't be the problem.
 
 **On your download page, say:**
 

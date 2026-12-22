@@ -62,6 +62,31 @@ It is usually `C:\Program Files (x86)\Steam\steamapps\common\Nosgoth`.
 Don't use the game's own **Play** or **Private Match** buttons for the castle. They only know the game's own maps.
 
 
+## Play with friends
+
+> **Not tested yet.** Nobody has joined a match on this map so far. If you try it, please
+> [say how it went](https://github.com/serferdinand2/ruined_castle_nosgoth_map/issues).
+
+1. Everyone installs the same version of the castle. `castle.bat` shows yours with option `6`.
+2. One player hosts. In the main menu, press `~`, type this line and press Enter:
+
+   ```
+   open castle_art_p?mode=tdm?bots=5?listen
+   ```
+
+3. The others type the host's address in their own main menu. This one is only an example:
+
+   ```
+   open 203.0.113.5:7777
+   ```
+
+- **On the same network:** use the local address of the host's computer. On Windows, open a Command Prompt and type `ipconfig`.
+  It's the **IPv4 Address**.
+- **Over the internet:** use the host's public address. To see it, the host searches the web for "what is my ip". The host's
+  router has to pass port 7777 (UDP) on to their computer: look for "port forwarding" in its settings.
+- Give your address only to people you trust.
+
+
 ## Turn it off
 
 Close Nosgoth, start `castle.bat`, type `2` and press Enter. It removes exactly the two files it added.
@@ -75,9 +100,8 @@ This is an alpha version. Known issues and limits:
 
 - **The castle isn't in the game's map menu.** The Play and Private Match screens can't list it. Start it from
   the console, as shown above.
-- **Playing with friends hasn't been tested.** `castle.bat` has options to host (`4`) and join (`5`), but nobody has
-  played a match over the internet on this map yet. Everyone in a match needs the same version: `castle.bat`
-  shows yours with option `6`.
+- **Playing with friends hasn't been tested.** The steps are [above](#play-with-friends), but nobody has joined a match on
+  this map yet. The game may refuse players who join this way.
 - **`castle.bat` hasn't run on a real Windows PC yet**, only in a Windows emulator. If it fails, use the
   install by hand above.
 - **Bots** don't go through walls after a Tyrant breaks them. Once, a bot got stuck on a stair railing.
