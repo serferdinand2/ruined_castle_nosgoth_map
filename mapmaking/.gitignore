@@ -1,0 +1,12 @@
+build/
+mod/
+out/
+udk/install/
+udk/drive/drive.exe
+assets/polyhaven/
+assets/ready/
+preview/models.js
+preview/*.html
+.map_name
+__pycache__/
+*.zip

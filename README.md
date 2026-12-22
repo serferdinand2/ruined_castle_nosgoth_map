@@ -86,6 +86,12 @@ This is an alpha version. Known issues and limits:
 | ![The throne room and its broken floor](images/throne-room.jpg) | ![The catacombs](images/catacombs.jpg) |
 
 
+## Make your own map
+
+[How to make a map for Nosgoth](mapmaking/README.md) explains, step by step, how this castle was made. The tools that
+built it are in the same folder, with two small example maps to start from.
+
+
 ## Version
 
 `4a460db4` (0.2 alpha). `castle.bat` shows yours with option `6`.

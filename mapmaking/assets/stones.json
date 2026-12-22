@@ -1,0 +1,17 @@
+{
+  "outer": {"picture": "outer"},
+  "wall": {"picture": "wall", "tint": [1, 0.9, 0.82]},
+  "rubble": {"picture": "rubble", "tint": [0.8, 0.86, 0.78]},
+  "plaster": {"picture": "smooth", "tint": [0.62, 0.5, 0.44], "worn": "brick", "metres": 8},
+  "red": {"picture": "smooth", "tint": [0.5, 0.13, 0.11], "worn": "brick", "metres": 8},
+  "smoke": {"picture": "smooth", "tint": [0.46, 0.44, 0.38], "worn": "brick", "metres": 8},
+  "flag": {"picture": "flag"},
+  "cobble": {"picture": "cobble", "tint": [0.62, 0.64, 0.7]},
+  "alley": {"picture": "alley", "tint": [0.85, 0.92, 0.85]},
+  "timber": {"picture": "timber", "tint": [0.85, 0.76, 0.68]},
+  "beams": {"picture": "timber", "tint": [0.48, 0.43, 0.38]},
+  "slate": {"picture": "slate", "tint": [0.9, 0.92, 1]},
+  "vault": {"picture": "rock", "tint": [0.7, 0.72, 0.66]},
+  "rock": {"picture": "rock", "tint": [0.86, 0.87, 0.92]},
+  "ground": {"picture": "ground", "tint": [0.95, 0.95, 0.95]}
+}
